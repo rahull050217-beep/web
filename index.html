@@ -1,11 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leaf & Pot – Plant Shop</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+<header>
+  <h1>🌿 Leaf &amp; Pot</h1>
+  <button id="cartBtn" aria-label="Open cart">Cart (<span id="count">0</span>)</button>
+</header>
+
+<section class="hero">
+  <h2>Houseplants that are hard to kill.</h2>
+  <p>Pick a plant, add it to your cart, and we'll pack it with care.</p>
+</section>
+
+<div class="tools">
+  <input id="search" type="search" placeholder="Search plants" aria-label="Search plants">
+  <select id="category" aria-label="Filter by category">
+    <option value="all">All categories</option>
+    <option value="Indoor">Indoor</option>
+    <option value="Succulent">Succulent</option>
+    <option value="Flowering">Flowering</option>
+  </select>
+  <select id="sort" aria-label="Sort products">
+    <option value="default">Sort: Featured</option>
+    <option value="low">Price: low to high</option>
+    <option value="high">Price: high to low</option>
+  </select>
+</div>
+
+<main id="products" class="grid"></main>
+<p id="none" class="empty" hidden>No plants match your search. Try a different word or category.</p>
+
+<div id="overlay"></div>
+<aside id="drawer" aria-label="Shopping cart">
+  <button class="close" id="closeBtn" aria-label="Close cart">×</button>
+  <h2>Your cart</h2>
+  <div id="items"></div>
+  <div class="total"><span>Total</span><span id="total">₹0</span></div>
+  <button class="checkout" id="checkout">Place order</button>
+</aside>
+<div id="toast" role="status"></div>
+
+<script src="script.js"></script>
 </body>
 </html>
